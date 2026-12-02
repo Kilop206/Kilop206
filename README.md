@@ -16,7 +16,7 @@
 <p align="left">
   I'm Guilherme from Brazil<br><br>
   - 🔭 Working as a Young Apprentice at <strong>WEG</strong><br>
-  - 📚 Currently learning <strong>ABAP</strong><br>
+  - 📚 Currently learning <strong>API</strong><br>
   - ⚡ Developing creative media in my free time<br>
   - ⚙️ 2nd place in <strong>Industry 4.0</strong> at WorldSkills SC 2026
 </p>
